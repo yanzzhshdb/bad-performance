@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "badperformance",
+  "version": "${version}",
+  "name": "Bad Performance",
+  "description": "Namanya doang yang bad. Mod optimasi client: culling jarak, kurangi partikel, matikan efek berat, hemat FPS saat game di background.",
+  "authors": ["Kamu"],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/badperformance/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.badperf.BadPerformance"],
+    "modmenu": ["dev.badperf.ModMenuIntegration"]
+  },
+  "mixins": ["badperformance.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  },
+  "suggests": { "modmenu": "*", "sodium": "*", "lithium": "*" }
+}
